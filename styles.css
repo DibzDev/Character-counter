@@ -1,0 +1,7 @@
+#char-count {
+      font-weight: bold;
+      color: black;
+    }
+    .limit-reached {
+      color: red;
+    }
